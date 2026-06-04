@@ -1,0 +1,6 @@
+{
+  "name": "Raita Mitra Social Trust",
+  "description": "The official dynamic web portal of Raita Mitra Social Trust (R), Hubballi, Karnataka, dedicated to empowering farmers, rural youth, and women through welfare initiatives, AI and digital training, and healthcare.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
